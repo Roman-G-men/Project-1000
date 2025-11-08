@@ -1,0 +1,470 @@
+[
+  {
+    "id": "br_001",
+    "text": "Толщина передних тормозных колодок",
+    "category": "Тормоза",
+    "modes": ["brakes", "full"],
+    "required": true,
+    "active": true,
+    "answers": [
+      {"label": ">70% (в норме)", "code": "OK", "requires_photo": false},
+      {"label": "30–70% (под наблюдение)", "code": "ATTENTION", "requires_photo": false},
+      {"label": "<30% (замена)", "code": "REPLACE_NOW", "requires_photo": true}
+    ]
+  },
+  {
+    "id": "br_002",
+    "text": "Толщина задних тормозных колодок",
+    "category": "Тормоза",
+    "modes": ["brakes", "full"],
+    "required": true,
+    "active": true,
+    "answers": [
+      {"label": ">70% (в норме)", "code": "OK", "requires_photo": false},
+      {"label": "30–70% (под наблюдение)", "code": "ATTENTION", "requires_photo": false},
+      {"label": "<30% (замена)", "code": "REPLACE_NOW", "requires_photo": true}
+    ]
+  },
+  {
+    "id": "br_003",
+    "text": "Передние тормозные диски (толщина/биение/перегрев)",
+    "category": "Тормоза",
+    "modes": ["brakes", "full"],
+    "required": true,
+    "active": true,
+    "answers": [
+      {"label": "Без дефектов", "code": "OK", "requires_photo": false},
+      {"label": "Кромка/следы перегрева (контроль)", "code": "ATTENTION", "requires_photo": false},
+      {"label": "Сильный износ/биение (замена)", "code": "REPLACE_NOW", "requires_photo": true}
+    ]
+  },
+  {
+    "id": "br_004",
+    "text": "Задние диски/барабаны",
+    "category": "Тормоза",
+    "modes": ["brakes", "full"],
+    "required": true,
+    "active": true,
+    "answers": [
+      {"label": "В норме", "code": "OK", "requires_photo": false},
+      {"label": "Следы износа (контроль)", "code": "ATTENTION", "requires_photo": false},
+      {"label": "Износ/деформация (замена)", "code": "REPLACE_NOW", "requires_photo": true}
+    ]
+  },
+  {
+    "id": "br_005",
+    "text": "Тормозные шланги/трубки",
+    "category": "Тормоза",
+    "modes": ["brakes", "full"],
+    "required": true,
+    "active": true,
+    "answers": [
+      {"label": "Без трещин/подтёков", "code": "OK", "requires_photo": false},
+      {"label": "Следы старения (контроль)", "code": "ATTENTION", "requires_photo": false},
+      {"label": "Трещины/вздутие/подтёк (замена)", "code": "REPLACE_NOW", "requires_photo": true}
+    ]
+  },
+  {
+    "id": "br_006",
+    "text": "Суппорты (пыльники, направляющие)",
+    "category": "Тормоза",
+    "modes": ["brakes", "full"],
+    "required": true,
+    "active": true,
+    "answers": [
+      {"label": "В норме", "code": "OK", "requires_photo": false},
+      {"label": "Требуется чистка/смазка (контроль)", "code": "ATTENTION", "requires_photo": false},
+      {"label": "Заклинивание/повреждение (ремонт/замена)", "code": "REPLACE_NOW", "requires_photo": true}
+    ]
+  },
+  {
+    "id": "br_007",
+    "text": "Тормозная жидкость (срок/влажность)",
+    "category": "Тормоза",
+    "modes": ["brakes", "full"],
+    "required": true,
+    "active": true,
+    "answers": [
+      {"label": "<2 лет или влажность в норме", "code": "OK", "requires_photo": false},
+      {"label": "2–3 года (контроль)", "code": "ATTENTION", "requires_photo": false},
+      {"label": ">3 лет или влажность >3% (замена)", "code": "REPLACE_NOW", "requires_photo": true}
+    ]
+  },
+  {
+    "id": "br_008",
+    "text": "Стояночный тормоз (эффективность)",
+    "category": "Тормоза",
+    "modes": ["brakes", "full"],
+    "required": true,
+    "active": true,
+    "answers": [
+      {"label": "В норме", "code": "OK", "requires_photo": false},
+      {"label": "Требуется регулировка (контроль)", "code": "ATTENTION", "requires_photo": false},
+      {"label": "Не держит (ремонт/замена)", "code": "REPLACE_NOW", "requires_photo": true}
+    ]
+  },
+  {
+    "id": "br_009",
+    "text": "ABS датчики/тонкольца",
+    "category": "Тормоза",
+    "modes": ["brakes", "full"],
+    "required": true,
+    "active": true,
+    "answers": [
+      {"label": "В норме", "code": "OK", "requires_photo": false},
+      {"label": "Есть замечания (контроль)", "code": "ATTENTION", "requires_photo": false},
+      {"label": "Неисправен/повреждён (замена)", "code": "REPLACE_NOW", "requires_photo": true}
+    ]
+  },
+  {
+    "id": "br_010",
+    "text": "Следы подтеканий в контуре",
+    "category": "Тормоза",
+    "modes": ["brakes", "full"],
+    "required": true,
+    "active": true,
+    "answers": [
+      {"label": "Нет подтеканий", "code": "OK", "requires_photo": false},
+      {"label": "Следы давних подтёков (контроль)", "code": "ATTENTION", "requires_photo": false},
+      {"label": "Свежие подтёки (ремонт/замена)", "code": "REPLACE_NOW", "requires_photo": true}
+    ]
+  },
+  {
+    "id": "sh_001",
+    "text": "Внешние подтекания жидкостей",
+    "category": "Общее",
+    "modes": ["short", "full"],
+    "required": true,
+    "active": true,
+    "answers": [
+      {"label": "Не обнаружено", "code": "OK", "requires_photo": false},
+      {"label": "Следы/запотевание (контроль)", "code": "ATTENTION", "requires_photo": false},
+      {"label": "Свежие подтёки (устранить)", "code": "REPLACE_NOW", "requires_photo": true}
+    ]
+  },
+  {
+    "id": "sh_002",
+    "text": "Уровень/состояние масла ДВС",
+    "category": "ДВС",
+    "modes": ["short", "full"],
+    "required": true,
+    "active": true,
+    "answers": [
+      {"label": "В норме", "code": "OK", "requires_photo": false},
+      {"label": "Потемнение/подмена скоро (контроль)", "code": "ATTENTION", "requires_photo": false},
+      {"label": "Ниже минимума/грязное (замена)", "code": "REPLACE_NOW", "requires_photo": true}
+    ]
+  },
+  {
+    "id": "sh_003",
+    "text": "АКБ (пусковое напряжение)",
+    "category": "Электрика",
+    "modes": ["short", "full"],
+    "required": true,
+    "active": true,
+    "answers": [
+      {"label": "Заводит уверенно", "code": "OK", "requires_photo": false},
+      {"label": "Просадки (контроль)", "code": "ATTENTION", "requires_photo": false},
+      {"label": "Слабый запуск (замена/заряд)", "code": "REPLACE_NOW", "requires_photo": true}
+    ]
+  },
+  {
+    "id": "sh_004",
+    "text": "Ошибки OBD (сканер)",
+    "category": "Электроника",
+    "modes": ["short", "full"],
+    "required": true,
+    "active": true,
+    "answers": [
+      {"label": "Ошибок нет", "code": "OK", "requires_photo": false},
+      {"label": "Незначительные (контроль)", "code": "ATTENTION", "requires_photo": false},
+      {"label": "Критические ошибки (устранить)", "code": "REPLACE_NOW", "requires_photo": true}
+    ]
+  },
+  {
+    "id": "sh_005",
+    "text": "Передние тормозные колодки/диски (визуально)",
+    "category": "Тормоза",
+    "modes": ["short"],
+    "required": true,
+    "active": true,
+    "answers": [
+      {"label": "Без замечаний", "code": "OK", "requires_photo": false},
+      {"label": "Есть износ (контроль)", "code": "ATTENTION", "requires_photo": false},
+      {"label": "Требуется замена", "code": "REPLACE_NOW", "requires_photo": true}
+    ]
+  },
+  {
+    "id": "sh_006",
+    "text": "Шины: протектор и давление",
+    "category": "Шины",
+    "modes": ["short", "full"],
+    "required": true,
+    "active": true,
+    "answers": [
+      {"label": "Протектор и давление в норме", "code": "OK", "requires_photo": false},
+      {"label": "Износ/неравномерность (контроль)", "code": "ATTENTION", "requires_photo": false},
+      {"label": "Сильный износ/повреждение (замена)", "code": "REPLACE_NOW", "requires_photo": true}
+    ]
+  },
+  {
+    "id": "sh_007",
+    "text": "Внешнее освещение",
+    "category": "Электрика",
+    "modes": ["short", "full"],
+    "required": true,
+    "active": true,
+    "answers": [
+      {"label": "Все лампы работают", "code": "OK", "requires_photo": false},
+      {"label": "Тусклое/мерцание (контроль)", "code": "ATTENTION", "requires_photo": false},
+      {"label": "Не работает/перегорает (замена)", "code": "REPLACE_NOW", "requires_photo": true}
+    ]
+  },
+  {
+    "id": "sh_008",
+    "text": "Стеклоочистители/омыватель",
+    "category": "Общее",
+    "modes": ["short", "full"],
+    "required": true,
+    "active": true,
+    "answers": [
+      {"label": "В норме", "code": "OK", "requires_photo": false},
+      {"label": "Износ/потеки (контроль)", "code": "ATTENTION", "requires_photo": false},
+      {"label": "Плохо чистят/не работает (замена/ремонт)", "code": "REPLACE_NOW", "requires_photo": true}
+    ]
+  },
+  {
+    "id": "sh_009",
+    "text": "Уровень антифриза",
+    "category": "ОЖ",
+    "modes": ["short", "full"],
+    "required": true,
+    "active": true,
+    "answers": [
+      {"label": "Норма/нет утечек", "code": "OK", "requires_photo": false},
+      {"label": "Ниже нормы (контроль)", "code": "ATTENTION", "requires_photo": false},
+      {"label": "Сильно ниже/утечка (устранить)", "code": "REPLACE_NOW", "requires_photo": true}
+    ]
+  },
+  {
+    "id": "sh_010",
+    "text": "Воздушный фильтр",
+    "category": "ДВС",
+    "modes": ["short", "full"],
+    "required": true,
+    "active": true,
+    "answers": [
+      {"label": "Чистый", "code": "OK", "requires_photo": false},
+      {"label": "Пыльный (контроль)", "code": "ATTENTION", "requires_photo": false},
+      {"label": "Грязный (замена)", "code": "REPLACE_NOW", "requires_photo": true}
+    ]
+  },
+  {
+    "id": "fl_011",
+    "text": "Подтекания масла ДВС",
+    "category": "ДВС",
+    "modes": ["full"],
+    "required": true,
+    "active": true,
+    "answers": [
+      {"label": "Нет", "code": "OK", "requires_photo": false},
+      {"label": "Запотевание (контроль)", "code": "ATTENTION", "requires_photo": false},
+      {"label": "Подтёк (устранить)", "code": "REPLACE_NOW", "requires_photo": true}
+    ]
+  },
+  {
+    "id": "fl_012",
+    "text": "Свечи зажигания/накаливания",
+    "category": "ДВС",
+    "modes": ["full"],
+    "required": true,
+    "active": true,
+    "answers": [
+      {"label": "В норме", "code": "OK", "requires_photo": false},
+      {"label": "Износ (контроль)", "code": "ATTENTION", "requires_photo": false},
+      {"label": "Неисправны (замена)", "code": "REPLACE_NOW", "requires_photo": true}
+    ]
+  },
+  {
+    "id": "fl_013",
+    "text": "Воздушный фильтр ДВС (детально)",
+    "category": "ДВС",
+    "modes": ["full"],
+    "required": true,
+    "active": true,
+    "answers": [
+      {"label": "Чистый", "code": "OK", "requires_photo": false},
+      {"label": "Пыльный (контроль)", "code": "ATTENTION", "requires_photo": false},
+      {"label": "Грязный (замена)", "code": "REPLACE_NOW", "requires_photo": true}
+    ]
+  },
+  {
+    "id": "fl_014",
+    "text": "Привод ГРМ (ремень/цепь)",
+    "category": "ДВС",
+    "modes": ["full"],
+    "required": true,
+    "active": true,
+    "answers": [
+      {"label": "Без нареканий", "code": "OK", "requires_photo": false},
+      {"label": "Шумы/признаки (контроль)", "code": "ATTENTION", "requires_photo": false},
+      {"label": "Признаки износа (замена)", "code": "REPLACE_NOW", "requires_photo": true}
+    ]
+  },
+  {
+    "id": "fl_015",
+    "text": "Подтекания КПП/раздатки",
+    "category": "Трансмиссия",
+    "modes": ["full"],
+    "required": true,
+    "active": true,
+    "answers": [
+      {"label": "Нет", "code": "OK", "requires_photo": false},
+      {"label": "Запотевание (контроль)", "code": "ATTENTION", "requires_photo": false},
+      {"label": "Подтёк (устранить)", "code": "REPLACE_NOW", "requires_photo": true}
+    ]
+  },
+  {
+    "id": "fl_016",
+    "text": "Подушки ДВС/КПП",
+    "category": "ДВС",
+    "modes": ["full"],
+    "required": true,
+    "active": true,
+    "answers": [
+      {"label": "В норме", "code": "OK", "requires_photo": false},
+      {"label": "Признаки износа (контроль)", "code": "ATTENTION", "requires_photo": false},
+      {"label": "Порваны/просевшие (замена)", "code": "REPLACE_NOW", "requires_photo": true}
+    ]
+  },
+  {
+    "id": "fl_017",
+    "text": "Амортизаторы передние",
+    "category": "Подвеска",
+    "modes": ["full"],
+    "required": true,
+    "active": true,
+    "answers": [
+      {"label": "Сухие, без подтёков", "code": "OK", "requires_photo": false},
+      {"label": "Запотевание (контроль)", "code": "ATTENTION", "requires_photo": false},
+      {"label": "Подтёки/просадка (замена)", "code": "REPLACE_NOW", "requires_photo": true}
+    ]
+  },
+  {
+    "id": "fl_018",
+    "text": "Амортизаторы задние",
+    "category": "Подвеска",
+    "modes": ["full"],
+    "required": true,
+    "active": true,
+    "answers": [
+      {"label": "Сухие, без подтёков", "code": "OK", "requires_photo": false},
+      {"label": "Запотевание (контроль)", "code": "ATTENTION", "requires_photo": false},
+      {"label": "Подтёки/просадка (замена)", "code": "REPLACE_NOW", "requires_photo": true}
+    ]
+  },
+  {
+    "id": "fl_019",
+    "text": "Сайлентблоки рычагов",
+    "category": "Подвеска",
+    "modes": ["full"],
+    "required": true,
+    "active": true,
+    "answers": [
+      {"label": "В норме", "code": "OK", "requires_photo": false},
+      {"label": "Есть трещины (контроль)", "code": "ATTENTION", "requires_photo": false},
+      {"label": "Разрывы/люфт (замена)", "code": "REPLACE_NOW", "requires_photo": true}
+    ]
+  },
+  {
+    "id": "fl_020",
+    "text": "Шаровые/рулевые наконечники",
+    "category": "Рулевое",
+    "modes": ["full"],
+    "required": true,
+    "active": true,
+    "answers": [
+      {"label": "Люфтов нет", "code": "OK", "requires_photo": false},
+      {"label": "Минимальные люфты (контроль)", "code": "ATTENTION", "requires_photo": false},
+      {"label": "Существенный люфт/пыльник (замена)", "code": "REPLACE_NOW", "requires_photo": true}
+    ]
+  },
+  {
+    "id": "fl_021",
+    "text": "Пыльники ШРУС/рейки",
+    "category": "Рулевое",
+    "modes": ["full"],
+    "required": true,
+    "active": true,
+    "answers": [
+      {"label": "Целые", "code": "OK", "requires_photo": false},
+      {"label": "Микротрещины (контроль)", "code": "ATTENTION", "requires_photo": false},
+      {"label": "Разрывы/утечка смазки (замена)", "code": "REPLACE_NOW", "requires_photo": true}
+    ]
+  },
+  {
+    "id": "fl_022",
+    "text": "Ступичные подшипники",
+    "category": "Подвеска",
+    "modes": ["full"],
+    "required": true,
+    "active": true,
+    "answers": [
+      {"label": "Шума нет", "code": "OK", "requires_photo": false},
+      {"label": "Шум/гул (контроль)", "code": "ATTENTION", "requires_photo": false},
+      {"label": "Сильный гул/люфт (замена)", "code": "REPLACE_NOW", "requires_photo": true}
+    ]
+  },
+  {
+    "id": "fl_023",
+    "text": "Масло АКПП/вариатор",
+    "category": "Трансмиссия",
+    "modes": ["full"],
+    "required": true,
+    "active": true,
+    "answers": [
+      {"label": "Состояние в норме", "code": "OK", "requires_photo": false},
+      {"label": "Потемнение (контроль)", "code": "ATTENTION", "requires_photo": false},
+      {"label": "Запах/грязь (замена)", "code": "REPLACE_NOW", "requires_photo": true}
+    ]
+  },
+  {
+    "id": "fl_024",
+    "text": "Антифриз (срок/плотность детально)",
+    "category": "ОЖ",
+    "modes": ["full"],
+    "required": true,
+    "active": true,
+    "answers": [
+      {"label": "В норме", "code": "OK", "requires_photo": false},
+      {"label": "Снижение параметров (контроль)", "code": "ATTENTION", "requires_photo": false},
+      {"label": "Не соответствует (замена)", "code": "REPLACE_NOW", "requires_photo": true}
+    ]
+  },
+  {
+    "id": "fl_025",
+    "text": "Фильтр салона",
+    "category": "ТО",
+    "modes": ["full"],
+    "required": true,
+    "active": true,
+    "answers": [
+      {"label": "Чистый", "code": "OK", "requires_photo": false},
+      {"label": "Пыльный (контроль)", "code": "ATTENTION", "requires_photo": false},
+      {"label": "Загрязнён (замена)", "code": "REPLACE_NOW", "requires_photo": true}
+    ]
+  },
+  {
+    "id": "fl_026",
+    "text": "Ошибки OBD/лампы индикации (детально)",
+    "category": "Электроника",
+    "modes": ["full"],
+    "required": true,
+    "active": true,
+    "answers": [
+      {"label": "Ошибок нет", "code": "OK", "requires_photo": false},
+      {"label": "Незначительные (контроль)", "code": "ATTENTION", "requires_photo": false},
+      {"label": "Критические (устранить)", "code": "REPLACE_NOW", "requires_photo": true}
+    ]
+  }
+]
